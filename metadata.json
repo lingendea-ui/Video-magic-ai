@@ -1,0 +1,5 @@
+{
+  "name": "Video Magic AI",
+  "description": "A professional AI video generation studio using Google Veo and Gemini models for cinematic text-to-video and image-to-video creation.",
+  "requestFramePermissions": []
+}
