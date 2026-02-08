@@ -1,0 +1,28 @@
+{
+  "cli": {
+    "version": ">= 7.0.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "NODE_VERSION": "20.10.0"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "NODE_VERSION": "20.10.0"
+      }
+    },
+    "production": {
+      "env": {
+        "NODE_VERSION": "20.10.0"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
